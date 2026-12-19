@@ -7,4 +7,4 @@
 
 **building lately:** [cognira](https://cognira.dev) (a self-learning AI assistant), [thethomas.tech](https://thethomas.tech), and random hardware/software projects
 
-**say hi** on [x](https://x.com/2KoolForSch00l), [youtube](https://youtube.com/@RealThomasConway), or [tiktok](https://www.tiktok.com/@realthomasconway)
+**say hi** on [x](https://x.com/2KoolForSch00l), [youtube](https://youtube.com/@RealThomasConway), [tiktok](https://www.tiktok.com/@realthomasconway), or [discord](https://discord.gg/R6eGdTGpnB)
